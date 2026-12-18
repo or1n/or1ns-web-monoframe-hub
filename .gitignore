@@ -1,2 +1,6 @@
 *.key
 secrets.enc
+.env
+*.db
+data/
+*.key
