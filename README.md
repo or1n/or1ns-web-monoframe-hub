@@ -9,3 +9,5 @@ Home for the data of the Monoframe site ([or1ns-web-monoframe](https://github.co
 | Local only, git-ignored | Live data folder, tokens, `.env` |
 
 Nothing is stored here yet; the site is one page for now.
+
+Licensed under the [Apache License 2.0](LICENSE).
